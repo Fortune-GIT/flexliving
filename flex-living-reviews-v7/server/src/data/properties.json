@@ -1,0 +1,109 @@
+{
+  "273513": {
+    "propertyId": "273513",
+    "title": "Vast 2 Bed Balcony Flat in Highbury",
+    "location": "Highbury, London",
+    "guests": 5,
+    "bedrooms": 2,
+    "baths": 1,
+    "size": "85 m\u00b2",
+    "images": [
+      "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "summary": "Bright 2-bedroom with balcony in leafy Highbury. Quick access to the Victoria line, perfect for mid\u2011term stays.",
+    "listingIdForReviews": "shoreditch-heights-29",
+    "pricePerNight": 260,
+    "coords": [
+      51.5572,
+      -0.1029
+    ]
+  },
+  "357421": {
+    "propertyId": "357421",
+    "title": "Impressive 2 Bed Apartment in Wapping",
+    "location": "Wapping, London",
+    "guests": 5,
+    "bedrooms": 2,
+    "baths": 2,
+    "size": "90 m\u00b2",
+    "images": [
+      "https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1200&auto=format&fit=crop"
+    ],
+    "pricePerNight": 290,
+    "coords": [
+      51.5079,
+      -0.0556
+    ],
+    "listingIdForReviews": "kensington-mews-12"
+  },
+  "357412": {
+    "propertyId": "357412",
+    "title": "3 Bed Garden Flat in Acton",
+    "location": "Acton, London",
+    "guests": 8,
+    "bedrooms": 3,
+    "baths": 2,
+    "size": "105 m\u00b2",
+    "images": [
+      "https://images.unsplash.com/photo-1523217582562-09d0def993a6?q=80&w=1200&auto=format&fit=crop"
+    ],
+    "pricePerNight": 347,
+    "coords": [
+      51.5087,
+      -0.276
+    ],
+    "listingIdForReviews": "shoreditch-heights-29"
+  }
+  ,
+  "401001": {
+    "propertyId": "401001",
+    "title": "Modern Open Plan Living",
+    "location": "Shoreditch, London",
+    "guests": 2,
+    "bedrooms": 1,
+    "baths": 1,
+    "size": "60 m²",
+    "images": [
+      "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "summary": "Stylish open plan apartment in the heart of Shoreditch. Perfect for singles or couples.",
+    "listingIdForReviews": "shoreditch-modern-01",
+    "pricePerNight": 220,
+    "coords": [51.526, -0.078]
+  },
+  "401002": {
+    "propertyId": "401002",
+    "title": "Luxury Penthouse Suite",
+    "location": "Mayfair, London",
+    "guests": 4,
+    "bedrooms": 2,
+    "baths": 2,
+    "size": "120 m²",
+    "images": [
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "summary": "Top floor penthouse with stunning city views and luxury amenities.",
+    "listingIdForReviews": "mayfair-penthouse-02",
+    "pricePerNight": 600,
+    "coords": [51.509, -0.149]
+  },
+  "401003": {
+    "propertyId": "401003",
+    "title": "Bright Family Apartment",
+    "location": "Notting Hill, London",
+    "guests": 5,
+    "bedrooms": 3,
+    "baths": 2,
+    "size": "110 m²",
+    "images": [
+      "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "summary": "Spacious and bright apartment ideal for families, close to parks and cafes.",
+    "listingIdForReviews": "nottinghill-family-03",
+    "pricePerNight": 480,
+    "coords": [51.509, -0.197]
+  }
+}

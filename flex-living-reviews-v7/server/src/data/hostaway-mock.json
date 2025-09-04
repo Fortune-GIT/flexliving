@@ -1,0 +1,205 @@
+{
+  "status": "success",
+  "result": [
+    {
+      "id": 7453,
+      "listingId": "shoreditch-heights-29",
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Shane and family are wonderful! Would definitely host again :)",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-21 22:45:14",
+      "guestName": "Shane Finkelstein",
+      "listingName": "2B N1 A - 29 Shoreditch Heights"
+    },
+    {
+      "id": 7454,
+      "listingId": "shoreditch-heights-29",
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 9,
+      "publicReview": "Great stay, but Wi-Fi could be faster.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "location",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2021-03-14 10:05:00",
+      "guestName": "Marta",
+      "listingName": "2B N1 A - 29 Shoreditch Heights"
+    },
+    {
+      "id": 7455,
+      "listingId": "shoreditch-heights-29",
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 7,
+      "publicReview": "Nice apartment, a bit noisy at night due to the street.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 8
+        },
+        {
+          "category": "communication",
+          "rating": 7
+        },
+        {
+          "category": "location",
+          "rating": 6
+        }
+      ],
+      "submittedAt": "2022-07-01 18:30:00",
+      "guestName": "Daniel",
+      "listingName": "2B N1 A - 29 Shoreditch Heights"
+    },
+    {
+      "id": 8101,
+      "listingId": "kensington-mews-12",
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 10,
+      "publicReview": "Absolutely spotless and amazing host. Would come back!",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "location",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2023-05-19 08:20:00",
+      "guestName": "Paula",
+      "listingName": "Kensington Mews 12 \u2013 Garden Flat"
+    },
+    {
+      "id": 8102,
+      "listingId": "kensington-mews-12",
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 8,
+      "publicReview": "Lovely flat, had minor issue with hot water but host resolved quickly.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "location",
+          "rating": 8
+        }
+      ],
+      "submittedAt": "2024-02-02 14:10:00",
+      "guestName": "Arun",
+      "listingName": "Kensington Mews 12 \u2013 Garden Flat"
+    },
+    {
+      "id": 8103,
+      "listingId": "kensington-mews-12",
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Guest left the flat tidy and followed all house rules. Thank you!",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2024-09-15 12:00:00",
+      "guestName": "Host",
+      "listingName": "Kensington Mews 12 \u2013 Garden Flat"
+    },
+    {
+      "id": 9001,
+      "listingId": "shoreditch-heights-29",
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 6,
+      "publicReview": "Check-in was confusing. Keys pickup location unclear.",
+      "reviewCategory": [
+        {
+          "category": "checkin",
+          "rating": 5
+        },
+        {
+          "category": "communication",
+          "rating": 6
+        },
+        {
+          "category": "location",
+          "rating": 7
+        }
+      ],
+      "submittedAt": "2025-01-07 09:00:00",
+      "guestName": "Andr\u00e9",
+      "listingName": "2B N1 A - 29 Shoreditch Heights"
+    },
+    {
+      "id": 9002,
+      "listingId": "kensington-mews-12",
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 9,
+      "publicReview": "Great location near the park, quiet at night.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "location",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2025-06-12 17:45:00",
+      "guestName": "Selina",
+      "listingName": "Kensington Mews 12 \u2013 Garden Flat"
+    }
+  ]
+}

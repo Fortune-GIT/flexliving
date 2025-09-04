@@ -1,0 +1,221 @@
+/* ENHANCED FILTER SECTION */
+.filters-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr .8fr .8fr;
+  gap: .5rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  padding: .75rem;
+  border-bottom: 1px solid #e2e8f0;
+
+  /* visual polish */
+  background: linear-gradient(90deg, #f8fafc 80%, #e0e7ef 100%);
+  box-shadow: 0 2px 8px rgba(30,64,175,0.04);
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+  transition: box-shadow 0.2s;
+}
+.filters-row .chip {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  border: 1px solid #d1d5db;
+  border-radius: .75rem;
+  padding: .55rem .75rem;
+
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #18415a;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: 0 1px 2px rgba(30,64,175,0.04);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.filters-row .chip:hover {
+  background: #e0e7ef;
+  box-shadow: 0 2px 8px rgba(30,64,175,0.08);
+}
+@media (max-width: 768px) {
+  .filters-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    border-radius: 0.5rem;
+    padding: 1rem;
+  }
+}
+
+/* PRICE BADGE */
+.price-badge {
+  position: absolute;
+  right: .75rem;
+  top: .75rem;
+
+  display: inline-block;
+  background: linear-gradient(90deg, #f8fafc 60%, #e0e7ef 100%);
+  color: #18415a;
+  font-weight: 600;
+  font-size: 1.15rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba(30,64,175,0.07);
+  padding: 0.5rem 1.1rem 0.4rem 1.1rem;
+  margin: 0.5rem 0;
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+.price-badge .text-xs {
+  display: block;
+  font-size: 0.85rem;
+  color: #64748b;
+  font-weight: 400;
+  margin-top: 0.15rem;
+}
+
+@tailwind base;
+@tailwind components;
+
+.footer-rule {
+  width: 100%;
+  height: 1px;
+  background: rgba(255,255,255,0.18);
+  margin-top: 2.25rem;
+  margin-bottom: 0.5rem;
+}
+
+@tailwind utilities;
+
+/* THEME TOKENS & LAYOUT */
+:root{ --brand-green:#0f3e3a; --brand-cream:#f6f7f5; --header-h:72px; }
+.container{max-width:112rem;margin:0 auto;padding:0 1rem}
+.card{background:#fff;border-radius:1rem;box-shadow:0 1px 2px rgba(0,0,0,.05);border:1px solid #e2e8f0}
+
+.site-header{position:sticky;top:0;z-index:40;transition:background-color .25s ease, box-shadow .25s ease}
+.site-header .inner{height:var(--header-h);display:flex;align-items:center;justify-content:space-between}
+.site-header.scrolled{background:var(--brand-green);box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.site-header.scrolled a{color:#fff}
+.site-header .brand{display:flex;align-items:center;gap:.5rem}
+.site-header nav a { color:#1f2937 }
+.site-header.scrolled nav a { color:#fff }
+.site-header nav a:hover { opacity:.85 }
+.site-header .tag { font-size:12px; color:#6b7280; padding:0 .25rem }
+.site-header.scrolled .tag { color:#e5e7eb }
+
+.layout{display:grid;grid-template-columns: minmax(0, 58%) minmax(0, 42%); gap:1rem}
+.pane-left{height:calc(100vh - var(--header-h)); overflow-y:auto; padding-bottom:2rem}
+.pane-right{position:sticky; top:var(--header-h); height:calc(100vh - var(--header-h));}
+.pane-left::-webkit-scrollbar{width:10px}
+.pane-left::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:9999px}
+.pane-left::-webkit-scrollbar-track{background:#f1f5f9}
+
+.listing-card{border-radius:1rem; overflow:hidden; border:1px solid #e5e7eb; background:#fff; box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.listing-media{position:relative; background:#e5e7eb}
+.listing-media img{width:100%; height:220px; object-fit:cover; display:block; transition:opacity .2s ease}
+.listing-body{padding:.75rem .9rem}
+.meta{color:#666; font-size:.85rem}
+.meta small{color:#64748b}
+
+.skeleton{background:linear-gradient(100deg,#e5e7eb 40%,#f3f4f6 50%,#e5e7eb 60%);background-size:200% 100%;animation:shine 1.2s infinite linear;}
+@keyframes shine{to{background-position-x:-200%}}
+
+.map-card{height:100%; border-radius:1rem; overflow:hidden; border:1px solid #e5e7eb; background:#fff}
+
+
+.footer{background:var(--brand-green); color:#fff; margin-top:2rem; padding-top:2rem}
+.footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:2rem}
+.footer h4{font-weight:700; margin-bottom:.75rem}
+.footer a{color:#d1fae5}
+.footer .copy{border-top:1px solid rgba(255,255,255,.2); margin-top:1.25rem; padding:.75rem 0; color:#e2e8f0}
+
+/* 
+   FOOTER
+   */
+.site-footer {
+  background-color: #20504f !important; /* exactly same as header */
+  color: #ffffff !important;
+  isolation: isolate;
+
+  margin-top: 4rem;
+  padding-top: 3.5rem;
+  padding-bottom: 1rem;
+
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
+.site-footer, .site-footer * { opacity: 1 !important; }
+
+/* container width & side padding to match the reference */
+.site-footer .footer-container {
+  max-width: 72rem; /* = 1152px ~ the reference */
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+@media (min-width: 1024px) {
+  .site-footer .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1.2fr; /* Join x2 + 4 singles */
+    gap: 3rem;
+    align-items: start;
+  }
+}
+
+/* headings & links */
+.site-footer h4 { font-weight: 700; margin: 0 0 .75rem; color: #fff; }
+.site-footer p, .site-footer li, .site-footer a { color: rgba(255,255,255,.92); }
+.site-footer a:hover { text-decoration: underline; }
+
+/* inputs */
+.footer-input {
+  background-color: #163f3b !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255,255,255,.14) !important;
+  border-radius: .5rem;
+  padding: .55rem .75rem;
+  width: 100%;
+}
+.footer-input::placeholder { color: rgba(255,255,255,.7); }
+
+/* badges */
+.country-badge {
+  display: inline-flex;
+  width: 1.75rem;
+  justify-content: center;
+  font-size: .75rem;
+  font-weight: 700;
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  border-radius: .375rem;
+  padding: .125rem .25rem;
+}
+.muted { opacity: .9; }
+
+/* copyright row */
+.site-footer .copyright {
+  margin-top: 0.5rem;
+  padding: 0.75rem 0 1.25rem;
+  text-align: center;
+  color: rgba(255,255,255,.9);
+  font-size: .95rem;
+}
+
+/* WhatsApp FAB like the original */
+.whatsapp-fab {
+  position: fixed;
+  right: 1.75rem;
+  bottom: 1.75rem;
+  width: 64px;
+  height: 64px;
+  border-radius: 9999px;
+  background: #25D366;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 14px 28px rgba(0,0,0,.22), 0 10px 10px rgba(0,0,0,.16);
+  transition: transform .15s ease, box-shadow .15s ease;
+  z-index: 50;
+}
+.whatsapp-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 32px rgba(0,0,0,.26), 0 12px 12px rgba(0,0,0,.2);
+}
+.whatsapp-fab svg { width: 28px; height: 28px; color: #fff; }
